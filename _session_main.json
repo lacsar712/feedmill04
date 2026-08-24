@@ -1,0 +1,12 @@
+﻿{
+    "tag":  "main",
+    "session_id":  "41c37d5a-28e1-4b52-a1ab-4d584d5e84c8",
+    "jsonl":  "C:\\Users\\lacsa\\.claude\\projects\\D--go-data-claude-run-bug669-feedmill04-main\\41c37d5a-28e1-4b52-a1ab-4d584d5e84c8.jsonl",
+    "exit_code":  {
+                      "value":  0,
+                      "PSComputerName":  "localhost",
+                      "RunspaceId":  "b11457d0-3556-418d-9448-60b5d3d33b2d",
+                      "PSShowComputerName":  false
+                  },
+    "out":  "D:\\go-data-claude-run\\bug669-feedmill04-main\\_claude_main.out.txt"
+}

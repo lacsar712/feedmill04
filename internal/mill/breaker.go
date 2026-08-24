@@ -26,6 +26,12 @@ func (b *TripBreaker) Fail() {
 }
 
 func (b *TripBreaker) Success() {
+	b.mu.Lock()
+	defer b.mu.Unlock()
+	// Reconciliation succeeded: clear the cross-shift failure tally so a
+	// later transient gateway timeout doesn't trip on stale counts.
+	b.failures = 0
+	b.open = false
 }
 
 func (b *TripBreaker) Open() bool {
